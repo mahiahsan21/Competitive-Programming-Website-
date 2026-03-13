@@ -1,0 +1,1 @@
+It's our undergrad on class web programming courses "Compitetive Programming Contest" website that four of the member we build this. The language we here use is frontend HTML,CSS logic JavaScript. And For backend using PHP and for database MySQl
