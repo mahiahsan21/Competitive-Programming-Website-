@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Bytewars</title>
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+            </div>
+            <div class="panel-deals border">
+                <a href="login.html">Login</a> | <a href="register.html">Register</a>
+            </div>
+        </div>
+        <div class="panel">
+            <div class="panel-all">
+                <i class="fa-solid fa-bars"></i> All
+            </div>
+            <div class="panel-ops">
+                <p><a href="index.html">Home</a></p>
+                <p><a href="contest.html">Contest</a></p>
+                <p>Problem Set</p>
+                <p>Rating</p>
+                <p>Calendar</p>
+                <p>Help</p>
+            </div>
+            <div class="nav-search border">
+                <input placeholder="Search" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="profile-container">
+        <div class="profile-info">
+            <h2>Unrated</h2>
+            <p><span class="username"><?php echo htmlspecialchars($username); ?></span></p>
+            <p>Contribution: <strong><?php echo htmlspecialchars($contribution); ?></strong></p>
+            <p>Friends: <strong><?php echo htmlspecialchars($friends_count); ?> users</strong></p>
+            <p><a href="#">My Friends</a></p>
+            <p><a href="#" class="settings-link">Change settings</a></p>
+            <p><a href="mailto:<?php echo htmlspecialchars($email); ?>" class="email"><?php echo htmlspecialchars($email); ?></a> (not visible)</p>
+            <p>Last visit: <span class="online-status">Online now</span></p>
+            <p>Registered: <?php echo htmlspecialchars($registration_date); ?> months ago</p>
+        </div>
+
+        <div class="profile-picture">
+            <label for="file-input">
+                <i class="fa-solid fa-circle-user"></i>
+            </label>
+            <input type="file" id="file-input" accept="image/*">
+            <p>Profile Change</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="foot-panel1">Back to Top</div>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know Us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Bytewars</a>
+                <a>Investor Relations</a>
+                <a>Devices</a>
+                <a>Research</a>
+            </ul>
+            <ul>
+                <p>Connect With Us</p>
+                <a>Facebook</a>
+                <a>Twitter</a>
+                <a>LinkedIn</a>
+            </ul>
+            <ul>
+                <p>Make Money with Us</p>
+                <a>Sell on Bytewars</a>
+                <a>Affiliate Program</a>
+            </ul>
+            <ul>
+                <p>Let Us Help You</p>
+                <a>Support</a>
+                <a>FAQ</a>
+                <a>Terms</a>
+            </ul>
+        </div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Conditions of Use</a>
+                <a>Privacy Notice</a>
+                <a>Your Ads Privacy Choices</a>
+            </div>
+            <div class="copyright">
+                © 2025 Bytewars, All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

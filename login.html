@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Bytewars</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+            </div>
+            <div class="panel-deals border">
+                <a href="login.php">Login</a> | <a href="register.html">Register</a>
+            </div>
+        </div>
+        <div class="panel">
+            <div class="panel-all">
+                <i class="fa-solid fa-bars"></i> All
+            </div>
+            <div class="panel-ops">
+                <p><a href="index.html">Home</a></p>
+                <p><a href="contest.html">Contest</a></p>
+                <p>Problem Set</p>
+                <p>Rating</p>
+                <p>Calendar</p>
+                <p>Help</p>
+            </div>
+            <div class="nav-search border">
+                <input placeholder="Search" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <div class="login-container">
+        <div class="login-box">
+            <h2>Login to Bytewars</h2>
+            <p id="error-message" class="error"></p>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="email" name="email" id="email" placeholder="Email" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" name="password" id="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="login-btn">Login</button>
+                <div class="remember-me">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me for a month</label>
+                </div>
+                
+                <a href="reset.html" class="forgot-password">Forget Password?</a>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', async function(event) {
+            event.preventDefault();
+
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+
+            const response = await fetch('login.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ email: email, password: password })
+            });
+
+            const result = await response.json();
+
+            if (result.success) {
+                window.location.href = 'profile.php';
+            } else {
+                document.getElementById('error-message').textContent = result.message;
+            }
+        });
+       
+    </script>
+    <footer>
+        <div class="foot-panel1">Back to Top</div>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know Us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Bytewars</a>
+                <a>Investor Relations</a>
+                <a>Devices</a>
+                <a>Research</a>
+            </ul>
+            <ul>
+                <p>Connect With Us</p>
+                <a>Facebook</a>
+                <a>Twitter</a>
+                <a>LinkedIn</a>
+            </ul>
+            <ul>
+                <p>Make Money with Us</p>
+                <a>Sell on Bytewars</a>
+                <a>Affiliate Program</a>
+            </ul>
+            <ul>
+                <p>Let Us Help You</p>
+                <a>Support</a>
+                <a>FAQ</a>
+                <a>Terms</a>
+            </ul>
+        </div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Conditions of Use</a>
+                <a>Privacy Notice</a>
+                <a>Your Ads Privacy Choices</a>
+            </div>
+            <div class="copyright">
+                © 2025 Bytewars, All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

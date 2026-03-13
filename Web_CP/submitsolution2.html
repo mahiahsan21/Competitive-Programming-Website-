@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="submitsolution2.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+            </div>
+            <div class="panel-deals border">
+                <a href="login.html">Login</a> | <a href="register.html">Register</a>
+            </div>
+        </div>
+        <div class="panel">
+            <div class="panel-all">
+                <i class="fa-solid fa-bars"></i> All
+            </div>
+            <div class="panel-ops">
+                <p><a href="index.html">Home</a></p>
+                <p><a href="contest.html">Contest</a></p>
+                <p>Problem Set</p>
+                <p>Rating</p>
+                <p>Calendar</p>
+                <p>Help</p>
+            </div>
+            <div class="nav-search border">
+                <input placeholder="Search" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="navbar2">
+        <ul>
+            <li><a href="#">Problems</a></li>
+            <li><a href="#">Submit Code</a></li>
+            <li><a href="#">Leaderboard</a></li>
+            <li><a href="#">Status</a></li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h2 class="title">Submit Solution</h2>
+
+        <form action="submit.php" method="post" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="problem">Problem:</label>
+                <select id="problem" name="problem" required>
+                    <option value="">Choose problem</option>
+                    <option value="1">Problem 1</option>
+                    <option value="2">Problem 2</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="language">Language:</label>
+                <select id="language" name="language" required>
+                    <option value="cpp">C/C++</option>
+                    <option value="java">Java</option>
+                    <option value="python">Python</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="code">Source Code:</label>
+                <textarea id="code" name="code" rows="10" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="file">Choose File:</label>
+                <input type="file" id="file" name="file">
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+
+    <footer>
+        <div class="foot-panel1">Back to Top</div>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know Us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Bytewars</a>
+                <a>Investor Relations</a>
+                <a>Devices</a>
+                <a>Research</a>
+            </ul>
+            <ul>
+                <p>Connect With Us</p>
+                <a>Facebook</a>
+                <a>Twitter</a>
+                <a>LinkedIn</a>
+            </ul>
+            <ul>
+                <p>Make Money with Us</p>
+                <a>Sell on Bytewars</a>
+                <a>Affiliate Program</a>
+            </ul>
+            <ul>
+                <p>Let Us Help You</p>
+                <a>Support</a>
+                <a>FAQ</a>
+                <a>Terms</a>
+            </ul>
+        </div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Conditions of Use</a>
+                <a>Privacy Notice</a>
+                <a>Your Ads Privacy Choices</a>
+            </div>
+            <div class="copyright">
+                © 2025 Bytewars, All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    
+</body>
+</html>

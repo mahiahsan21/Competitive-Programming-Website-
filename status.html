@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="status.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+            </div>
+            <div class="panel-deals border">
+                <a href="login.html">Login</a> | <a href="register.html">Register</a>
+            </div>
+        </div>
+        <div class="panel">
+            <div class="panel-all">
+                <i class="fa-solid fa-bars"></i> All
+            </div>
+            <div class="panel-ops">
+                <p><a href="index.html">Home</a></p>
+                <p><a href="contest.html">Contest</a></p>
+                <p><a href="problemset.php">Problem Set</a></p>
+                <p>Rating</p>
+                <p>Calendar</p>
+                <p>Help</p>
+            </div>
+            <div class="nav-search border">
+                <input placeholder="Search" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="navbar2">
+        <ul>
+            <li><a href="problemset.php" >Problems</a></li>
+            <li><a href="submitsolution.html">Submit Code</a></li>
+            <li><a href="contestleaderboard.php?contest_id=1">Leaderboard</a></li>
+            <li><a href="#" style="text-decoration: underline;">Status</a></li>
+        </ul>
+    </div>
+    <div class="contest-section">
+        <table>
+            
+            <tbody id="status-body">
+                <tr>
+                    <td>LogicGuru</td>
+                    <td>Mar/10/2025</td>
+                    <td>Two Sum</td>
+                    <td>15 mins 44sec</td>
+                    <td style="color: green;">Accepted</td>
+                </tr>
+                <tr>
+                    <td>CyberKnight</td>
+                    <td>Mar/11/2025</td>
+                    <td>Traffic Light</td>
+                    <td>15 mins 44sec</td>
+                    <td style="color: red;">Wrong</td>
+                </tr>
+                <tr>
+                    <td>SyntaxSlayer</td>
+                    <td>Mar/11/2025</td>
+                    <td>bitmarks, constructive algorithms, number theory</td>
+                    <td>15 mins 44sec</td>
+                    <td style="color: green;">Accepted</td>
+                </tr>
+                <tr>
+                    <td>CyberCode</td>
+                    <td>Mar/12/2025</td>
+                    <td><u>Gathering Sharks</u></td>
+                    <td>15 mins 44sec</td>
+                    <td style="color: red;">Wrong</td>
+                </tr>
+                <tr>
+                    <td>SyntaxError</td>
+                    <td>Mar/10/2025</td>
+                    <td><u>Squares on Grid Lines</u></td>
+                    <td>15 mins 44sec</td>
+                    <td style="color: green;">Accepted</td>
+                </tr>
+                <tr>
+                    <td>myomas100</td>
+                    <td>Mar/10/2025</td>
+                    <td><u>Secret Lilies and Roses</u></td>
+                    <td>30 mins 20sec</td>
+                    <td style="color: red;">Wrong</td>
+                </tr>
+                <tr>
+                    <td>killer12</td>
+                    <td>Mar/10/2025</td>
+                    <td>Battle of Survive</td>
+                    <td>16 mins 55sec</td>
+                    <td style="color: green;">Accepted</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+<footer>
+        <div class="foot-panel1">Back to Top</div>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know Us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Bytewars</a>
+                <a>Investor Relations</a>
+                <a>Devices</a>
+                <a>Research</a>
+            </ul>
+            <ul>
+                <p>Connect With Us</p>
+                <a>Facebook</a>
+                <a>Twitter</a>
+                <a>LinkedIn</a>
+            </ul>
+            <ul>
+                <p>Make Money with Us</p>
+                <a>Sell on Bytewars</a>
+                <a>Affiliate Program</a>
+            </ul>
+            <ul>
+                <p>Let Us Help You</p>
+                <a>Support</a>
+                <a>FAQ</a>
+                <a>Terms</a>
+            </ul>
+        </div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Conditions of Use</a>
+                <a>Privacy Notice</a>
+                <a>Your Ads Privacy Choices</a>
+            </div>
+            <div class="copyright">
+                © 2025 Bytewars, All rights reserved.
+            </div>
+        </div>
+    </footer>
+    <script>
+    // Load status data from PHP
+    window.onload = function () {
+        fetch('status.php')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('status-body').innerHTML = data;
+            })
+            .catch(error => {
+                console.error("Error fetching status:", error);
+            });
+    };
+</script>
+
+    
+</body>
+</html>

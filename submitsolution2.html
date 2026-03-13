@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Submit Solution</title>
+    <link rel="stylesheet" href="submitsolution2.css">
+</head>
+<body>
+<header>
+    <div class="navbar">
+        <div class="nav-logo border"><div class="logo"></div></div>
+        <div class="panel-deals border">
+            <a href="login.html">Login</a> | <a href="register.html">Register</a>
+        </div>
+    </div>
+    <div class="panel">
+        <div class="panel-all"><i class="fa-solid fa-bars"></i> All</div>
+        <div class="panel-ops">
+            <p><a href="index.html">Home</a></p>
+            <p><a href="contest.php">Contest</a></p>
+            <p>Problem Set</p>
+            <p><a href="rating.php">Rating</a></p>
+            <p><a href="calender.html">Calender</a></p>
+            <p><a href="help.html">Help</a></p>
+        </div>
+        <div class="nav-search border">
+            <input placeholder="Search" class="search-input">
+            <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+        </div>
+    </div>
+</header>
+
+<div class="navbar2">
+    <ul>
+        <li><a href="problemset.php">Problems</a></li>
+        <li><a href="#">Submit Code</a></li>
+        <li><a href="contestleaderboard.php">Leaderboard</a></li>
+        <li><a href="status.php">Status</a></li>
+    </ul>
+</div>
+
+<div class="container">
+    <h2 class="title">Submit Solution</h2>
+
+    <form action="submitsolution2.php" method="post" enctype="multipart/form-data">
+        
+        <input type="hidden" name="contest_id" value="<?= $_GET['contest_id'] ?? '1529' ?>">
+        <input type="hidden" name="problem_index" value="<?= $_GET['problem_index'] ?? 'A' ?>">
+        <input type="hidden" name="problem_name" value="<?= $_GET['problem_name'] ?? 'Unknown Problem' ?>">
+
+        <div class="form-group">
+            <label for="language_id">Language:</label>
+            <select name="language_id" required>
+                <option value="54">C++</option>
+                <option value="50">C</option>
+                <option value="71">Python</option>
+                <option value="62">Java</option>
+                <option value="63">JavaScript</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="code">Source Code:</label>
+            <textarea id="code" name="code" rows="10" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="custom_input">Custom Input (optional):</label>
+            <textarea name="custom_input" rows="6" placeholder="Paste input your code expects (e.g., test cases)"></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit</button>
+    </form>
+</div>
+
+<footer>
+    <div class="foot-panel1">Back to Top</div>
+    <div class="foot-panel2">
+        <ul><p>Get to Know Us</p><a>About Bytewars</a></ul>
+        <ul><p>Connect With Us</p><a>Facebook</a><a>Twitter</a></ul>
+        <ul><p>Make Money</p><a>Affiliate Program</a></ul>
+        <ul><p>Let Us Help</p><a>Support</a><a>FAQ</a></ul>
+    </div>
+    <div class="foot-panel4">
+        <div class="pages">
+            <a>Terms</a> <a>Privacy</a>
+        </div>
+        <div class="copyright">
+            © 2025 Bytewars, All rights reserved.
+        </div>
+    </div>
+</footer>
+</body>
+</html>

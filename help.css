@@ -1,0 +1,105 @@
+/* Reset and Base Styles (inherits from style.css) */
+body {
+    background-color: #f3f3f3;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Main Content Styling */
+main {
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h2 {
+    color: #232f3e;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h3 {
+    color: #37475a;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* Ordered List for FAQs */
+ol {
+    margin-left: 20px;
+}
+
+ol li {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Contact Section */
+.contact ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.contact ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.contact a {
+    color: #0073e6;
+    text-decoration: underline;
+}
+
+.contact a:hover {
+    text-decoration: none;
+}
+
+/* Address Section */
+.address p {
+    margin-top: 20px;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Footer Styles (inherits from style.css) */
+footer {
+    background: #232f3e;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 14px;
+}
+
+footer a {
+    color: #febd69;
+    text-decoration: underline;
+}
+
+footer a:hover {
+    text-decoration: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    ol li, .contact ul li {
+        font-size: 14px;
+    }
+}

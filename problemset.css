@@ -1,0 +1,326 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Header Container */
+header {
+    width: 100%;
+    background-color: #131921;
+    color: white;
+}
+
+/* Top Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 0 20px;
+    background-color: #131921;
+}
+
+/* Logo Section */
+.nav-logo .logo {
+    width: 120px;
+    height: 50px;
+    background-image: url('assets/logo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;     /* Or use 'contain' if you want full visibility */
+    background-position: center;
+}
+
+/* Login/Register */
+.panel-deals {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.panel-deals a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.panel-deals a:hover {
+    text-decoration: underline;
+}
+
+/* Bottom Panel - Menu and Search */
+.panel {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 20px;
+    background-color: #232f3e;
+}
+
+/* Left Menu Icon and "All" text */
+.panel-all {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 20px;
+    color: white;
+}
+
+.panel-all i {
+    margin-right: 5px;
+}
+
+/* Center Navigation Links */
+.panel-ops {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 20px;
+    margin-right: 10px;
+}
+
+.panel-ops a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.panel-ops a:hover {
+    text-decoration: underline;
+}
+
+/* Search Bar on the right */
+.nav-search {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 4px;
+    overflow: hidden;
+    height: 30px;
+}
+
+.search-input {
+    border: none;
+    padding: 5px 10px;
+    font-size: 14px;
+    outline: none;
+    width: 200px;
+}
+
+.search-icon {
+    background-color: #febd69;
+    color: black;
+    padding: 4px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.panel-ops p:hover, .panel-ops p:focus {
+    border: 2px solid white; /* White border like Amazon */
+    border-radius: 3px;
+}
+.border {
+    border: 2px solid transparent; /* Keeps layout stable */
+    padding: 5px;
+}
+.border:hover, .border:focus {
+    border: 2px solid white; /* White border on hover */
+    border-radius: 3px;
+}
+/*main content*/
+
+
+/* Navbar */
+ body {
+    font-family: Arial, sans-serif;
+    background-color: white; /* Light beige background */
+    margin: 0;
+    padding: 0;
+} 
+.navbar2 {
+    background-color: #9c9b9b; /* Dark blue/black navbar */
+    padding: 10px;
+      margin: 15px ; 
+    text-align: center;
+    border-radius: 15px;
+   
+    display: grid;
+   
+    justify-content: center;
+    
+}
+table th a{
+    text-decoration: none;
+    color: black;
+} 
+
+.navbar2 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar2 ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.navbar2 ul li a {
+    text-decoration: none;
+    color: rgb(77, 70, 70);
+    font-size: 16px;
+   
+    padding: 25px 10px;color: black;
+}
+
+.navbar2 ul li a:hover {
+    border-bottom: 2px solid white;
+}
+
+
+.contest-container {
+    width: 100%;
+    margin: auto;
+}
+
+.contest-section {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+h2 {
+    background-color: #ddd;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: left;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #ddd;
+    color: black;
+}
+
+td {
+    font-size: 14px;
+}
+
+td a {
+    text-decoration: none;
+    color: rgb(56, 1, 56);
+    font-weight: bold;
+}
+
+td a:hover {
+    text-decoration: underline;
+    color: red;
+}
+
+td submit:hover{
+    color: red; 
+}
+
+
+/* Responsive Design */
+@media (max-width: 800px) {
+    .contest-container {
+        width: 100%;
+        padding: 10px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+/* Footer Styles */
+footer {
+    background: #232f3e;
+    color: white;
+    text-align: center;
+    width: 100vw;
+    margin-top: 200px
+}
+
+.foot-panel1 {
+    background: #37475a;
+    padding: 15px 0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.foot-panel2 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: #232F3E;
+}
+
+.foot-panel2 ul {
+    list-style: none;
+    margin: 10px;
+    text-align: left;
+}
+
+.foot-panel2 p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.foot-panel2 a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.foot-panel4 {
+    font-size: 12px;
+    background-color: #131A22;
+    padding: 10px 0;
+}
+
+.pages a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.copyright {
+    margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .box {
+        width: 100%;
+    }
+
+    .nav-search {
+        margin-right: 10px;
+    }
+
+    .search-input {
+        width: 150px;
+    }
+}

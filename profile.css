@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Header Container */
+header {
+    width: 100%;
+    background-color: #131921;
+    color: white;
+}
+
+/* Top Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 0 20px;
+    background-color: #131921;
+}
+
+/* Logo Section */
+.nav-logo .logo {
+    width: 120px;
+    height: 50px;
+    background-image: url('assets/logo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;     /* Or use 'contain' if you want full visibility */
+    background-position: center;
+}
+
+/* Login/Register */
+.panel-deals {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.panel-deals a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.panel-deals a:hover {
+    text-decoration: underline;
+}
+
+/* Bottom Panel - Menu and Search */
+.panel {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 20px;
+    background-color: #232f3e;
+}
+
+/* Left Menu Icon and "All" text */
+.panel-all {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 20px;
+    color: white;
+}
+
+.panel-all i {
+    margin-right: 5px;
+}
+
+/* Center Navigation Links */
+.panel-ops {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 20px;
+    margin-right: 10px;
+}
+
+.panel-ops a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.panel-ops a:hover {
+    text-decoration: underline;
+}
+
+/* Search Bar on the right */
+.nav-search {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 4px;
+    overflow: hidden;
+    height: 30px;
+}
+
+.search-input {
+    border: none;
+    padding: 5px 10px;
+    font-size: 14px;
+    outline: none;
+    width: 200px;
+}
+
+.search-icon {
+    background-color: #febd69;
+    color: black;
+    padding: 4px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* Login Form Styles */
+.profile-container {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 5%;
+    flex: 1;
+    margin:250px 0
+}
+
+/* Profile Info */
+.profile-info {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 50%;
+}
+
+.profile-info h2 {
+    color: #333;
+}
+
+.profile-info p {
+    font-size: 16px;
+    color: #555;
+    margin: 8px 0;
+}
+
+.username {
+    color: red;
+    font-weight: bold;
+}
+
+.settings-link {
+    color: blue;
+    text-decoration: none;
+}
+
+.email {
+    color: green;
+}
+
+.online-status {
+    font-weight: bold;
+    color: darkgreen;
+}
+
+/* Profile Picture */
+.profile-picture {
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    width: 250px;
+    position: relative;
+}
+
+.profile-picture label {
+    display: block;
+    cursor: pointer;
+}
+
+.profile-picture i {
+    font-size: 100px; /* Increased icon size */
+    color: #555;
+    transition: color 0.3s;
+}
+
+.profile-picture i:hover {
+    color: #007bff;
+}
+
+.profile-picture input {
+    display: none; /* Hide file input */
+}
+
+.profile-picture p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+
+
+/* Footer Styles */
+footer {
+    background: #232f3e;
+    color: white;
+    text-align: center;
+    width: 100vw;
+    margin-top: auto;
+}
+
+.foot-panel1 {
+    background: #37475a;
+    padding: 15px 0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.foot-panel2 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: #232F3E;
+}
+
+.foot-panel2 ul {
+    list-style: none;
+    margin: 10px;
+    text-align: left;
+}
+
+.foot-panel2 p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.foot-panel2 a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.foot-panel4 {
+    font-size: 12px;
+    background-color: #131A22;
+    padding: 10px 0;
+}
+
+.pages a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.copyright {
+    margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .box {
+        width: 100%;
+    }
+
+    .nav-search {
+        margin-right: 10px;
+    }
+
+    .search-input {
+        width: 150px;
+    }
+}
